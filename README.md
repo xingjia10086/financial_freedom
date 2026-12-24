@@ -431,3 +431,13 @@ Get a more comprehensive understanding of the company data you are interested in
 Collects a unique dashboard that can quickly provide a market overview, conducts in-depth research on each project to provide the most important and relevant metrics, and constantly updates the cryptocurrency heat and new coin lists.
 
 :love_letter: **All data and resources are compiled from public platform data.**
+
+---
+
+<!-- xingjia-sites-card -->
+### 关于作者 · 星佳（在香港的宁夏三娃老父亲）
+
+- 🧭 **免费香港续签工具（30 秒风险自测 & 倒排日历）**：[books.xingjia.xyz/tools/renewal-check/](https://books.xingjia.xyz/tools/renewal-check/?utm_source=github&utm_medium=readme&utm_campaign=renewal_tool)
+- 📕 **两本书《别再卷了：去赚美金》×《永远记得你还有家人》**：[books.xingjia.xyz](https://books.xingjia.xyz/?utm_source=github&utm_medium=readme&utm_campaign=bundle_149)
+- 📚 **359 篇公开文章 & 香港家庭真实账本**：[ai.xingjia.xyz](https://ai.xingjia.xyz/?utm_source=github&utm_medium=readme&utm_campaign=portal)
+- 🐦 **X (Twitter)**：[@xingjia520](https://x.com/xingjia520) ｜ 🎬 **YouTube**：[@xingjia520](https://www.youtube.com/@xingjia520)
